@@ -1,6 +1,6 @@
 # Système de vote — CLI only (Hardhat + Solidity)
 
-Aucun frontend. Tout se fait en ligne de commande.
+Tout se fait en ligne de commande.
 
 ## Installation
 ```bash
@@ -18,27 +18,28 @@ npx hardhat node
 ```bash
 npx hardhat run scripts/deploy.js --network localhost
 # ou
-CANDIDATES="Marie,Jean,Zoe" npx hardhat run scripts/deploy.js --network localhost
+CANDIDATES="Marie,Jean,Zoe" 
+npx hardhat run scripts/deploy.js --network localhost
 ```
 
 ### Voter
 ```bash
-VOTING_ADDR=0x... CANDIDATE=1 FROM_INDEX=2 npx hardhat run scripts/vote.js --network localhost
+VOTING_ADDR=0x...(adresse à copier) CANDIDATE=1 FROM_INDEX=2 npx hardhat run scripts/vote.js --network localhost
 ```
 
 ### Résultats
 ```bash
-VOTING_ADDR=0x... npx hardhat run scripts/results.js --network localhost
+VOTING_ADDR=0x...(adresse à copier) npx hardhat run scripts/results.js --network localhost
 ```
 
 ### Statut
 ```bash
-VOTING_ADDR=0x... npx hardhat run scripts/status.js --network localhost
+VOTING_ADDR=0x...(adresse à copier) npx hardhat run scripts/status.js --network localhost
 ```
 
 ### Fermer (owner)
 ```bash
-VOTING_ADDR=0x... npx hardhat run scripts/close.js --network localhost
+VOTING_ADDR=0x...(adresse à copier) npx hardhat run scripts/close.js --network localhost
 ```
 
 ### Démo complète
@@ -46,6 +47,3 @@ VOTING_ADDR=0x... npx hardhat run scripts/close.js --network localhost
 npx hardhat run scripts/simulate.js --network localhost
 ```
 
-## Dépannage
-- Restez dans le dossier du projet (présence de `hardhat.config.js`).
-- Versions compatibles déjà fixées dans `package.json`.

@@ -1,0 +1,22 @@
+{
+  "name": "blockchain-vote-cli",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "vote": "hardhat run scripts/vote.js --network localhost",
+    "results": "hardhat run scripts/results.js --network localhost",
+    "close": "hardhat run scripts/close.js --network localhost",
+    "status": "hardhat run scripts/status.js --network localhost",
+    "simulate": "hardhat run scripts/simulate.js --network localhost"
+  },
+  "devDependencies": {
+    "hardhat": "2.26.0",
+    "@nomicfoundation/hardhat-toolbox": "6.1.0",
+    "ethers": "6.14.2",
+    "chai": "^4.3.10"
+  }
+}
